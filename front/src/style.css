@@ -1,0 +1,69 @@
+body{
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+    background-color: rgb(223, 233, 218);
+}
+h2{
+    font-weight: bold;
+}
+.btn-show{
+    background-color: rgb(16, 26, 10);
+    color: rgb(255, 255, 255);
+}
+.btn-edit {
+    background-color: rgb(119, 153, 96);
+    font-weight: bold;
+}
+.btn-delete{
+    background-color: rgb(207, 207, 207);
+    font-weight: bold;
+}
+.btn{
+    padding: 10px;
+    margin: 5px;
+}
+.bg-pink{
+        background-color: rgb(163, 171, 255);
+}
+nav {
+    background-color: rgb(34, 39, 25);
+}
+
+img {
+    border-radius: 8px;
+}
+.img-cliente{
+    border-radius: 90px;
+}
+.cliente{
+    padding: 2rem;
+    background-color: rgba(135, 150, 111, 0.589);
+    border-radius: 8px;
+}
+
+.card{
+    border-radius: 10px;
+}
+
+.nav-link{
+    margin: 5px;
+    padding: 10px;
+}
+
+.alert{
+    background-color: rgb(93, 99, 82);
+    color: aliceblue;
+    border-color: aliceblue;
+}
+
+.badge{
+    background-color: rgba(69, 107, 47, 0.692);
+}
+
+.footer{
+     background-color: rgba(14, 20, 11, 0.849);
+     color: aliceblue;
+}
+
+.footer a{
+    color: aliceblue;
+}
