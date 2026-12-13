@@ -22,12 +22,14 @@ async function iniciarServidor(){
     try{
         await conectarDB()
 
-        app.listen(3333, () => {
-            console.log("Funcionando... en http://localhost:3333")
-        })
+        const PORT = process.env.PORT || 3333
+        app.listen(PORT, () => {
+            console.log(`Funcionando... en el puerto ${PORT}`)
+    })
             
     }catch(error){
         console.error("Error al querer iniciar el servidor:", error)
     }
 }
 iniciarServidor()
+
