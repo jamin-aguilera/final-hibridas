@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3333/api"
+const API_URL = import.meta.env.VITE_API_URL
 
 export async function call(endpoint, method = "GET", body = undefined) {
     const usuario = JSON.parse(localStorage.getItem("usuario"))
